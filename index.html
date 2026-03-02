@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOES GARAGE | Premium Branded Footwear</title>
+    <meta name="description"
+        content="Discover original branded shoes at affordable prices. Quality checked, nationwide delivery.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Main Style -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="header" class="header">
+        <div class="container header-content">
+            <div class="logo">
+                <a href="#home">SHOES<span>GARAGE</span></a>
+            </div>
+
+            <nav class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#shop">Shop</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-icons">
+                <button aria-label="Search" class="icon-btn"><i data-lucide="search"></i></button>
+                <button aria-label="Cart" class="icon-btn"><i data-lucide="shopping-cart"></i><span
+                        class="cart-badge">0</span></button>
+                <a href="https://wa.me/1234567890" aria-label="WhatsApp" class="icon-btn whatsapp-icon"><i
+                        data-lucide="phone"></i></a>
+                <button class="mobile-menu-btn" aria-label="Menu"><i data-lucide="menu"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content fade-in-up">
+            <h1>Branded Shoes at Affordable Prices</h1>
+            <p>Original branded shoes in excellent condition. Elevate your streetwear game without breaking the bank.
+            </p>
+            <a href="#shop" class="btn btn-primary">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories section-padding bg-light">
+        <div class="container">
+            <div class="section-title text-center hidden">
+                <h2>Shop by Category</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="category-grid">
+                <a href="#shop" class="category-card hidden">
+                    <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&q=80&w=600"
+                        alt="Sneakers" loading="lazy">
+                    <div class="category-info">
+                        <h3>Sneakers</h3>
+                    </div>
+                </a>
+                <a href="#shop" class="category-card hidden" style="transition-delay: 100ms;">
+                    <img src="https://images.unsplash.com/photo-1614252339460-e1451a9b31e1?auto=format&fit=crop&q=80&w=600"
+                        alt="Formal Shoes" loading="lazy">
+                    <div class="category-info">
+                        <h3>Formal Shoes</h3>
+                    </div>
+                </a>
+                <a href="#shop" class="category-card hidden" style="transition-delay: 200ms;">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&q=80&w=600"
+                        alt="Sports Shoes" loading="lazy">
+                    <div class="category-info">
+                        <h3>Sports Shoes</h3>
+                    </div>
+                </a>
+                <a href="#shop" class="category-card hidden" style="transition-delay: 300ms;">
+                    <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&q=80&w=600"
+                        alt="Casual Shoes" loading="lazy">
+                    <div class="category-info">
+                        <h3>Casual Shoes</h3>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section id="shop" class="featured-products section-padding">
+        <div class="container">
+            <div class="section-title text-center hidden">
+                <h2>Featured Products</h2>
+                <div class="underline"></div>
+            </div>
+
+            <!-- Filters -->
+            <div class="filters hidden">
+                <select class="filter-select" aria-label="Brand Filter">
+                    <option value="all">All Brands</option>
+                    <option value="nike">Nike</option>
+                    <option value="adidas">Adidas</option>
+                    <option value="puma">Puma</option>
+                </select>
+                <select class="filter-select" aria-label="Size Filter">
+                    <option value="all">All Sizes</option>
+                    <option value="8">US 8</option>
+                    <option value="9">US 9</option>
+                    <option value="10">US 10</option>
+                </select>
+                <select class="filter-select" aria-label="Price Filter">
+                    <option value="all">Any Price</option>
+                    <option value="under50">Under $50</option>
+                    <option value="under100">Under $100</option>
+                </select>
+            </div>
+
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card hidden">
+                    <div class="product-badges">
+                        <span class="badge sale">Sale</span>
+                        <span class="badge stock">Only 1 Left</span>
+                    </div>
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1511556532299-8f662fc26c06?auto=format&fit=crop&q=80&w=600"
+                            alt="Nike Air Max" loading="lazy">
+                        <div class="product-action">
+                            <button class="btn btn-primary full-width mb-2" onclick="addToCart()">Add to Cart</button>
+                            <a href="https://wa.me/1234567890" class="btn btn-whatsapp full-width"><i
+                                    data-lucide="phone" class="icon-sm"></i> Order via WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <p class="brand">Nike</p>
+                        <h3 class="product-title">Nike Air Max Vintage</h3>
+                        <div class="product-meta">
+                            <span class="size">Size: US 10</span>
+                            <span class="condition">Condition: 8/10</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$45.00</span>
+                            <span class="old-price">$80.00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card hidden" style="transition-delay: 100ms;">
+                    <div class="product-badges">
+                        <span class="badge stock">Like New</span>
+                    </div>
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&q=80&w=600"
+                            alt="Puma RS-X" loading="lazy">
+                        <div class="product-action">
+                            <button class="btn btn-primary full-width mb-2" onclick="addToCart()">Add to Cart</button>
+                            <a href="https://wa.me/1234567890" class="btn btn-whatsapp full-width"><i
+                                    data-lucide="phone" class="icon-sm"></i> Order via WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <p class="brand">Puma</p>
+                        <h3 class="product-title">Puma RS-X Retro</h3>
+                        <div class="product-meta">
+                            <span class="size">Size: US 9</span>
+                            <span class="condition">Condition: Like New</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$55.00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card hidden" style="transition-delay: 200ms;">
+                    <div class="product-badges">
+                        <span class="badge sale">Sale</span>
+                    </div>
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&q=80&w=600"
+                            alt="Nike Jordan 1" loading="lazy">
+                        <div class="product-action">
+                            <button class="btn btn-primary full-width mb-2" onclick="addToCart()">Add to Cart</button>
+                            <a href="https://wa.me/1234567890" class="btn btn-whatsapp full-width"><i
+                                    data-lucide="phone" class="icon-sm"></i> Order via WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <p class="brand">Nike</p>
+                        <h3 class="product-title">Jordan 1 High OG</h3>
+                        <div class="product-meta">
+                            <span class="size">Size: US 11</span>
+                            <span class="condition">Condition: 9/10</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$120.00</span>
+                            <span class="old-price">$160.00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card hidden" style="transition-delay: 300ms;">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?auto=format&fit=crop&q=80&w=600"
+                            alt="Adidas Ultraboost" loading="lazy">
+                        <div class="product-action">
+                            <button class="btn btn-primary full-width mb-2" onclick="addToCart()">Add to Cart</button>
+                            <a href="https://wa.me/1234567890" class="btn btn-whatsapp full-width"><i
+                                    data-lucide="phone" class="icon-sm"></i> Order via WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <p class="brand">Adidas</p>
+                        <h3 class="product-title">Adidas Ultraboost 21</h3>
+                        <div class="product-meta">
+                            <span class="size">Size: US 8.5</span>
+                            <span class="condition">Condition: 7/10</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$65.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="#shop" class="btn btn-outline">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="about" class="why-us section-padding bg-dark text-white">
+        <div class="container">
+            <div class="section-title text-center hidden">
+                <h2>Why Choose Us</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item hidden">
+                    <div class="feature-icon"><i data-lucide="award"></i></div>
+                    <h3>100% Original</h3>
+                    <p>Guaranteed authentic branded shoes curated by experts.</p>
+                </div>
+                <div class="feature-item hidden" style="transition-delay: 100ms;">
+                    <div class="feature-icon"><i data-lucide="check-circle"></i></div>
+                    <h3>Quality Checked</h3>
+                    <p>Every pair goes through rigorous cleaning and inspection.</p>
+                </div>
+                <div class="feature-item hidden" style="transition-delay: 200ms;">
+                    <div class="feature-icon"><i data-lucide="tag"></i></div>
+                    <h3>Affordable Pricing</h3>
+                    <p>Premium footwear at a fraction of the retail cost.</p>
+                </div>
+                <div class="feature-item hidden" style="transition-delay: 300ms;">
+                    <div class="feature-icon"><i data-lucide="truck"></i></div>
+                    <h3>Nationwide Delivery</h3>
+                    <p>Fast and secure shipping straight to your doorstep.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="reviews section-padding bg-light">
+        <div class="container">
+            <div class="section-title text-center hidden">
+                <h2>Customer Reviews</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card hidden">
+                    <div class="stars">
+                        <i data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i><i
+                            data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i><i
+                            data-lucide="star" class="filled"></i>
+                    </div>
+                    <p class="review-text">"Amazing quality! The vintage Nikes I ordered looked exactly like the photos
+                        and the condition was practically brand new. Will definitely buy again."</p>
+                    <div class="reviewer">
+                        <strong>- Sarah M.</strong>
+                    </div>
+                </div>
+                <div class="review-card hidden" style="transition-delay: 100ms;">
+                    <div class="stars">
+                        <i data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i><i
+                            data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i><i
+                            data-lucide="star" class="filled"></i>
+                    </div>
+                    <p class="review-text">"Super fast delivery and the packaging was excellent. The shoes are 100%
+                        authentic as claimed. Best store for sneakers."</p>
+                    <div class="reviewer">
+                        <strong>- Ahmed A.</strong>
+                    </div>
+                </div>
+                <div class="review-card hidden" style="transition-delay: 200ms;">
+                    <div class="stars">
+                        <i data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i><i
+                            data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i><i
+                            data-lucide="star"></i>
+                    </div>
+                    <p class="review-text">"Great prices for such good condition shoes. The only issue was I waited a
+                        week for my size, but the quality totally makes up for it!"</p>
+                    <div class="reviewer">
+                        <strong>- David O.</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section hidden">
+        <div class="container text-center">
+            <h2>Hurry! Limited Stock Available</h2>
+            <p>Most pairs are single pieces. Once they're gone, they're gone forever!</p>
+            <a href="#shop" class="btn btn-accent btn-large">Order Yours Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="#home" class="footer-logo">SHOES<span>GARAGE</span></a>
+                <p>Your ultimate destination for premium, quality-checked footwear.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#shop">Shop</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Return Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <ul>
+                    <li><a href="#">Sneakers</a></li>
+                    <li><a href="#">Formal Shoes</a></li>
+                    <li><a href="#">Sports Shoes</a></li>
+                    <li><a href="#">Casual Shoes</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul class="contact-info">
+                    <li><i data-lucide="map-pin"></i> 123 Fashion Street, NY 10001</li>
+                    <li><i data-lucide="phone"></i> +1 (234) 567-890</li>
+                    <li><i data-lucide="mail"></i> info@shoesgarage.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SHOES GARAGE. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/1234567890" class="floating-whatsapp" aria-label="Chat on WhatsApp">
+        <i data-lucide="message-circle"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+</body>
+
+</html>
